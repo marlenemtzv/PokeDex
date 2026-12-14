@@ -58,11 +58,11 @@ Guarda tus capturas en `docs/capturas/` con estos nombres:
 
 | Inicio | Filtros | Ficha |
 |---|---|---|
-| ![Inicio](docs/capturas/inicio.png) | ![Filtros](docs/capturas/filtros.png) | ![Ficha](docs/capturas/ficha.png) |
+| ! | ![Filtros] | ![Ficha] |
 
 | Sin conexión | Material You (otra paleta) |
 |---|---|
-| ![Sin conexión](docs/capturas/offline.png) | ![Material You](docs/capturas/material_you.png) |
+| ! | ![Material You] |
 
 ## 7. Cómo ejecutar
 1. Abre la carpeta en una versión reciente de Android Studio (AGP 9.5, SDK 37).
